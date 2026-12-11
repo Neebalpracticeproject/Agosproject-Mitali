@@ -1,0 +1,18 @@
+{
+  "name": "agos-playwright-framework",
+  "version": "1.0.0",
+  "private": true,
+  "type": "module",
+  "scripts": {
+    "test": "playwright test",
+    "test:headed": "playwright test --headed",
+    "test:create-flight": "playwright test tests/create-flight.spec.js",
+    "test:chat": "playwright test tests/chat.spec.js",
+    "report": "playwright show-report",
+    "install:browsers": "playwright install"
+  },
+  "devDependencies": {
+    "@playwright/test": "^1.57.0",
+    "dotenv": "^16.4.7"
+  }
+}
